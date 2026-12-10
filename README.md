@@ -90,9 +90,9 @@
    - **실제 실행 결과**: **`15 PASSED, 0 FAILED (100% 통과)`**
 
 2. **Compose UI 테스트 (Instrumented UI Tests)**:
-   - **테스트 파일**: `MealLogComposeUiTest.kt` (2개) + `ExampleInstrumentedTest.kt` (1개) = **총 3개**
+   - **테스트 파일**: `MealLogComposeUiTest.kt` (2개)
    - **검증 항목**: 음식 검색 및 선택 다이얼로그 팝업 동작, 하단 내비게이션 바 탭 전환 동작
-   - **실제 에뮬레이터(`emulator-5554`) 실행 결과**: **`3 PASSED, 0 FAILED (100% 통과)`**
+   - **실제 에뮬레이터(`emulator-5554`) 실행 결과**: **`2 PASSED, 0 FAILED (100% 통과)`**
 
 ---
 
@@ -250,3 +250,10 @@ UI 테스트에서는 음식 검색과 선택, 식사 기록 화면에서의 주
 단위 테스트 12개 이상과 Compose UI 테스트 2개 이상이 정상적으로 통과하는지도 확인해 줘.
 기존에 잘 작동하는 기능은 그대로 두고, 오류가 있는 부분만 수정해 줘.
 ```
+
+---
+## 🎬 시연 영상
+
+MealLog 앱의 주요 기능과 단위 테스트 및 Compose UI 테스트 실행 과정을 담은 시연 영상입니다.
+
+- [YouTube 시연 영상](https://www.youtube.com/watch?v=Sv5NTeFRVf4)
